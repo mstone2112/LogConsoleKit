@@ -1,3 +1,7 @@
+[![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fmstone2112%2FLogConsoleKit%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/mstone2112/LogConsoleKit)
+[![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fmstone2112%2FLogConsoleKit%2Fbadge%3Ftype%3Dplatforms)](https://swiftpackageindex.com/mstone2112/LogConsoleKit)
+
+LogConsoleKit is a Swift Package that captures your app's logs and crashes during development and testing, syncing them privately through your own iCloud account to the LogConsole companion viewer app on iPhone, iPad, and Mac.
 # LogConsoleKit
 
 The capture SDK and crash-capture mechanism, with CloudKit sync. This gets
